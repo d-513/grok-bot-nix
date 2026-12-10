@@ -14,11 +14,11 @@ let
   inherit (stdenv.hostPlatform) system;
 
   # Rewritten by ./update.sh from the stable JSON feed.
-  version = "1.10.1";
-  commitSha = "0076fb5d2e11c009908f1dc4476e7be70d373fa9";
+  version = "1.10.2";
+  commitSha = "62da397d7885f0055b58246b825462d375963faf";
   hashes = {
-    x86_64-linux = "sha256-q6OhDAmLddA84Kmy9Xgl90RgFk1e+MeI1e+Vu6CarO4=";
-    aarch64-linux = "sha256-UNFBJ8Bx611Bn2zue8dE1oulZ35MDTvyq62PT927wSw=";
+    x86_64-linux = "sha256-3tXfRlpqFUMGlP1W2XS0L27Hf1tB5f8yhk5waAi6e9A=";
+    aarch64-linux = "sha256-LPrv33muVOP84oBxlMvmKtQ3Z3vndZY93ywkiNCTGgs=";
   };
 
   archTag = {
